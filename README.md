@@ -5,11 +5,12 @@ Developer & AI Builder | Exploring Technology, Automation & Science
 I'm building a multidisciplinary career across Cybersecurity, Software Development, AI Automation and Biotechnology.
 
 🔐 Cybersecurity: IAM / IGA, PAM / CyberArk, Security Fundamentals
-💻 Software: Java & Middleware, Mainframe, Google Workspace
+💻 Software: Java & Middleware, Python, Mainframe, Google Workspace
 🤖 AI: Prompt Engineering, AI Automation, AI-Powered Services & Workflows
 🧬 Biotechnology: Interested in the intersection of Biology, Data & AI
 
 ### 🛠️ What I'm Building
+- Python automations and AI-powered tools
 - Secure systems and identity & access labs
 - Java & Middleware projects
 - AI automations and prompt-engineered solutions
