@@ -21,7 +21,11 @@ Learning by building. Turning ideas into real projects, automations and open-sou
 
 🌍 Open to remote opportunities worldwide - Tech, AI, Cybersecurity & Biotech
 
-<!--
+### 🚀 Meus Projetos
+
+- [Meu Portfólio](https://ricardo-devai.github.io/portfolio/)
+- [Lista de Tarefas](https://ricardo-devai.github.io/lista-de-tarefas/)
+- [Calculadora IMC Python](https://github.com/Ricardo-DevAI/calculadora-imc-python)<!--
 **Ricardo-DevAI/Ricardo-DevAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
